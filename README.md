@@ -7,7 +7,7 @@ This project demonstrates how electrical energy can be generated using piezoelec
 - Piezoelectric Sensors  
 - Bridge Rectifier  
 - Capacitor  
-- Rechargeable Battery  
+- Rechargeable Battery
 - Connecting Wires  
 
 ## 🔄 Working Principle
